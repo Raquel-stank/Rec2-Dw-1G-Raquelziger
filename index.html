@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<style>
+    body {
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff;
+
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button.clear-btn {
+    background-color: #dc3545;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.edit-btn {
+    color: #7fda94;
+    margin-right: 10px;
+}
+
+.delete-btn {
+    color: #f56e7b;
+}
+
+</style>
+
+<body>
+    
+    <div class="lista de super mercado">
+        <label for="excluirItens">Excluir itens</label>
+        <input button="Excluir" id="excluir item" />
+        <label for="adicionarItens">Adicionar itens</label>
+        <input id="adicionar item"/>
+        <label for="editarItem">Editar Item</label>
+        <input button="editarItem"/>
+        <label for="excluirTudo">Excluir todos os itens</label>
+        <input button="Excluir Tudo" id="excluirTudo"/>
+
+        <button onclick="salvarAlterações()">Salvar</button>
+    </div>
+        <button onclick="atualizar()">Atualizar lista</button>
+        <div id="lista">
+    </div>
+
+    <script>
+        
+    </script>
+
+</body>
+
+</html>
